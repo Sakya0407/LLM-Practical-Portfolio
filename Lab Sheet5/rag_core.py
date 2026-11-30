@@ -52,6 +52,6 @@ def answer(q, source=None):
     srcs = sorted({f"{d.metadata.get('source')} p.{d.metadata.get('page', 0)+1}" for d in docs})
     return resp, srcs
 
-if __name__ == "__main__":      # python rag_core.py  -> ingest everything in ./data
+if __name__ == "__main__":     
     os.makedirs(DATA_DIR, exist_ok=True)
     print(ingest_folder())
