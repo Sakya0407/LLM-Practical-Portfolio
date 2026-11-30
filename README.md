@@ -9,12 +9,12 @@ This repository collects my lab sessions, from classic NLP and a Transformer bui
 
 | Lab | Topic | What I built | Folder |
 |---|---|---|---|
-| 01 | Sentiment Analysis with Traditional ML | Text preprocessing, Bag-of-Words, Logistic Regression and SVM on the UCI sentiment dataset | [Lab-01-Machine-Learning](Lab-01-Machine-Learning/) |
-| 02 | AI in Everyday Challenges | **SipSync**, a smart hydration cap and app concept, developed with an LLM as a product partner | [Lab-02-AI-Everyday-Challenges](Lab-02-AI-Everyday-Challenges/) |
-| 03 | Tiny Transformer Language Model | A character-level Transformer built in PyTorch and trained on TinyStories to generate short stories | [Lab-03-Tiny-Transformer](Lab-03-Tiny-Transformer/) |
-| 04 | Fine-Tuning with LoRA / QLoRA | Qwen2.5-0.5B-Instruct fine-tuned on a custom café Q&A dataset, compared against the original model | [Lab-04-LoRA-Fine-Tuning](Lab-04-LoRA-Fine-Tuning/) |
-| 05 | RAG Architecture | A Streamlit university assistant that reads multiple PDFs and lets users upload their own | [Lab-05-RAG-Multi-PDF](Lab-05-RAG-Multi-PDF/) |
-| 06 | Tool-Using AI Agent | A local Ollama agent with calculator, memory, RAG and Google Calendar tools | [Lab-06-AI-Agents](Lab-06-AI-Agents/) |
+| 01 | Sentiment Analysis with Traditional ML | Text preprocessing, Bag-of-Words, Logistic Regression and SVM on the UCI sentiment dataset | [Lab Sheet1](Lab%20Sheet1/) |
+| 02 | AI in Everyday Challenges | **SipSync**, a smart hydration cap and app concept, developed with an LLM as a product partner | [Lab Sheet2](Lab%20Sheet2/) |
+| 03 | Tiny Transformer Language Model | A character-level Transformer built in PyTorch and trained on TinyStories to generate short stories | [Lab Sheet3](Lab%20Sheet3/) |
+| 04 | Fine-Tuning with LoRA / QLoRA | Qwen2.5-0.5B-Instruct fine-tuned on a custom café Q&A dataset, compared against the original model | [Lab Sheet4](Lab%20Sheet4/) |
+| 05 | RAG Architecture | A Streamlit university assistant that reads multiple PDFs and lets users upload their own | [Lab Sheet5](Lab%20Sheet5/) |
+| 06 | Tool-Using AI Agent | A local Ollama agent with calculator, memory, RAG and Google Calendar tools | [Lab Sheet6](Lab%20Sheet6/) |
 
 ## Skills demonstrated
 
@@ -34,12 +34,12 @@ Python, PyTorch, Hugging Face (Transformers, PEFT, TRL), scikit-learn, LangChain
 ```
 LLM-Practical-Portfolio/
 ├── README.md
-├── Lab-01-Machine-Learning/
-├── Lab-02-AI-Everyday-Challenges/
-├── Lab-03-Tiny-Transformer/
-├── Lab-04-LoRA-Fine-Tuning/
-├── Lab-05-RAG-Multi-PDF/
-└── Lab-06-AI-Agents/
+├── Lab Sheet1/
+├── Lab Sheet2/
+├── Lab Sheet3/
+├── Lab Sheet4/
+├── Lab Sheet5/
+└── Lab Sheet6/
 ```
 
 Each lab folder contains its own `README.md` with the setup steps, results and screenshots.
@@ -52,3 +52,5 @@ Each lab folder contains its own `README.md` with the setup steps, results and s
 ## Security note
 
 API credentials, OAuth tokens and local databases (`credentials.json`, `token.json`, `agent_memory.db`) are not included in this repository.
+
+
