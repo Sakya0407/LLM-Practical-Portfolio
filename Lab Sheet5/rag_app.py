@@ -1,4 +1,4 @@
-# Lab 5 task - Streamlit app: multiple PDFs + user uploads.  Run: streamlit run rag_app.py
+# Lab 5 task - Streamlit app: multiple PDFs + user uploads. 
 import os, tempfile, streamlit as st
 from rag_core import answer, ingest_pdf, ingest_folder, list_sources, DATA_DIR
 
