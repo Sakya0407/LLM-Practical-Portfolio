@@ -34,17 +34,6 @@ A local AI agent built with Python, LangChain and Ollama (Llama 3.2 3B). The age
 4. The tool runs and returns a result.
 5. The LLM writes the final answer from the tool result.
 
-## Test results
-
-| Query | Tool used | Result |
-|---|---|---|
-| Calculate 25 × 4 | `open_calculator` | Calculator opened and entered `25*4`, result **100** |
-| What is the date today? | `get_date_time` | Returned Thursday, 19th November 2026 |
-| Hi I'm Sakya, then what is my name? | `search_student_memory` | Saved the name, then answered "You are Sakya" |
-| What are the main subjects in the course? | `search_university_knowledge` | Retrieved from `course work.pdf`, page 15 (see observations) |
-| What is my schedule today? | `check_todays_schedule` | Google sign-in worked, "No events today" |
-| Create an event "Study session" tomorrow 10:00 to 11:00 | `create_calendar_event` | Event created with correct start and end times (+05:30) |
-
 ## Key observations
 
 - The 3B local model chose the right tool each time, and the printed tool name and arguments make the agent easy to follow.
