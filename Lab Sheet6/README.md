@@ -70,21 +70,5 @@ A local AI agent built with Python, LangChain and Ollama (Llama 3.2 3B). The age
 ### Google Calendar: create an event
 ![Create event](screenshots/05_calendar_create_event.png)
 
-## Setup
 
-```powershell
-.\rag_env\Scripts\Activate.ps1
-pip install -r requirements.txt
-ollama pull llama3.2:3b
-python lab6_agent.py
-```
 
-For Google Calendar, create your own OAuth client in Google Cloud (enable the Calendar API) and save it as `credentials.json` in the project folder. **This file is not included in the repository.**
-
-## Security note
-
-`credentials.json`, `token.json` and `agent_memory.db` are excluded with `.gitignore` because they hold private login details and personal memory data.
-
-## Author
-
-Sakya – Data Science undergraduate, NSBM Green University
