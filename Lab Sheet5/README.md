@@ -95,6 +95,4 @@ streamlit run rag_app.py    # chat window with PDF upload
 ### Uploading a new PDF and asking about it
 ![Upload](screenshots/04_upload_pdf.png)
 
-## Author
 
-Sakya – Data Science undergraduate, NSBM Green University
