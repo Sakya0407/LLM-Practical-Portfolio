@@ -42,27 +42,8 @@ Lab-05-RAG-Multi-PDF/
 └── screenshots/
 ```
 
-## Setup
 
-```powershell
-py -3.12 -m venv rag_env
-.\rag_env\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-
-ollama pull llama3.2:3b
-ollama pull qwen3-embedding:0.6b
-ollama list
 ```
-
-## Run
-
-```powershell
-python rag_core.py          # index the PDFs in data/
-python rag_pipeline.py      # terminal chat
-streamlit run rag_app.py    # chat window with PDF upload
-```
-
 ## Results
 
 | Test | Question | Result |
